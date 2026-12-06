@@ -2,7 +2,7 @@
 
 Paste a client's project request and get a draft brief. Each point is labelled **Confirmed**, **Unclear** or **Missing**. Confirmed and unclear points quote the client's exact words. Nothing is invented: unresolved items read "To be confirmed", and a point cannot be Confirmed without a quote or a recorded client answer.
 
-Live link: (add your deployed link here)
+Live link: https://harshithavb-pixel.github.io/briefready/
 
 ## Core workflow
 Paste request -> Review (labels and quotes) -> Edit -> Ask (questions to copy) -> Copy the brief and checklist.
