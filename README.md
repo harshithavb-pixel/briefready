@@ -34,4 +34,4 @@ Unit tests (above) and manual browser tests on desktop and phone width. (Add use
 
 
 ## AI and tool disclosure
-The interface design and the first code were produced with AI assistance (Claude). The team reviewed, ran and edited them. (Add any other AI or no-code tools you used.) No templates or earlier code were used. Problem statement from the organiser.
+The interface design and the first code were produced with AI assistance (Claude). The team reviewed, ran and edited them.  No templates or earlier code were used. Problem statement from the organiser.
