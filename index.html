@@ -14,13 +14,14 @@
 <label for="inp" class="q" style="display:block">Request text (English, up to 3000 characters)</label>
 <textarea id="inp" rows="6" maxlength="3000" placeholder="Example: Hi, we need a modern website for our bakery ASAP. It should show our menu. I will send the photos."></textarea>
 <div class="row"><button class="p" id="go">Analyse request</button><button id="clr">Clear</button><span class="q" id="cnt">0 / 3000</span></div>
-<div class="row"><span class="q">Try a sample:</span><button class="s" data-s="0">Bakery site</button><button class="s" data-s="1">Dog-walking app</button><button class="s" data-s="2">Candle store</button></div>
-<p id="msg" role="status" class="q"></p>
+<div class="row"><span class="q">Try a sample:</span><button class="s" data-s="0">Bakery site</button><button class="s" data-s="1">Dog-walking app</button><button class="s" data-s="2">Candle store</button><button class="s" data-s="3">Clinic site (has conflicts)</button></div>
 </section></div>
 <figure class="spec"><p>Hi, we need a modern <mark class="ok">website for our bakery</mark> <mark class="vg">ASAP</mark>. It should <mark class="ok">show our menu</mark>. I will send the photos.</p>
 <ul><li><span class="b confirmed">Confirmed</span> Website for our bakery</li><li><span class="b confirmed">Confirmed</span> Show our menu</li><li><span class="b unclear">Unclear</span> “ASAP”: by what exact date?</li><li><span class="b missing">Missing</span> Pages, budget, what counts as done</li></ul>
 <figcaption>Every confirmed point is tied to the client's own words. Gaps stay visible instead of being guessed.</figcaption></figure></div>
 <div id="res" hidden>
+<div class="row bar"><label for="type">Project type</label><select id="type"></select><span class="q" id="typeNote"></span></div>
+<section class="card" id="confCard"><h2>Possible conflicts</h2><p class="q">Settle these before you quote. Type the client’s reply under the matching question below.</p><div id="conf"></div></section>
 <div class="cols">
 <aside class="card" style="position:sticky;top:8px"><h2>Original request</h2><p class="q">Click “Show in request” on a point to highlight its exact phrase.</p><div class="orig" id="orig"></div><div id="unc"></div></aside>
 <div>
@@ -34,8 +35,15 @@
 <p id="hintB" class="q" hidden>You edited this text, so it will not update by itself. Click “Rebuild from points” to refresh it.</p>
 <div class="row"><button class="p" id="cpb">Copy brief</button><button id="cpq">Copy questions only</button><button id="rbb">Rebuild from points</button></div>
 <div class="q"><label><input type="checkbox"> I checked every Confirmed item against its quote.</label><br><label><input type="checkbox"> Unanswered fields still say “To be confirmed”.</label><br><label><input type="checkbox"> I reviewed the questions before sending them.</label></div></section>
+<section class="card"><h2>6. Check a later client message</h2><p class="q">Client sent something new? Paste it here to see what is already agreed and what is extra.</p>
+<label for="later" class="q" style="display:block">Later message (up to 2000 characters)</label>
+<textarea id="later" rows="4" maxlength="2000" placeholder="Example: Can you also add online payments? And we need it by 1 April."></textarea>
+<div class="row"><button class="p" id="chk">Check message</button><button id="smp">Try a sample message</button></div>
+<div id="chg"></div></section>
 </div></div></div>
 </main>
+<p id="msg" role="status"></p>
+<script src="checks.js"></script>
 <script src="analyzer.js"></script>
 <script src="app.js"></script>
 </body></html>
